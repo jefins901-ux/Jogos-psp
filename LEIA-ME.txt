@@ -1,0 +1,28 @@
+ESTRADA ABERTA - PSP (versao simplificada)
+
+O QUE E
+Um corrida pseudo-3D para o PSP: estrada com curvas, carro, direcao e freio.
+NAO e o mundo de 160 km do HTML. O PSP nao roda o mapa HTML.
+
+COMO COMPILAR (PC com Linux ou WSL, ou Docker)
+1. Instale o PSPSDK (pspdev). A forma mais facil: imagem Docker "pspdev/pspdev".
+   Ex.: docker run --rm -v "$PWD":/src -w /src pspdev/pspdev make
+2. Dentro desta pasta, rode:  make
+3. Saida: EstradaAberta.EBOOT.PBP
+
+COMO INSTALAR NO PSP
+1. Copie a pasta EstradaAberta contendo EBOOT.PBP para:
+   memory stick:/PSP/GAME/EstradaAberta/EBOOT.PBP
+   (ou, se tiver CFW, para /PSP/GAME/ como pasta propria)
+2. No PSP, abra Game > Memory Stick e execute "Estrada Aberta".
+
+CONTROLES
+X ............ acelerar
+Quadrado .... freio
+Analogico / setas esquerda-direita .... direcao
+HOME ........ sair
+
+STATUS
+Codigo escrito e checado com cabecalhos de teste (compila sem erro).
+NAO foi compilado com o PSPSDK real nem testado num PSP. Se o make der erro,
+mande a mensagem de erro para ajustar.
